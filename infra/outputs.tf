@@ -1,9 +1,15 @@
-output "database_endpoint" {
-  description = "Endpoint do połączenia z bazą danych"
-  value       = aws_db_instance.postgres.endpoint
+output "rds_endpoint" {
+  value = aws_db_instance.postgres.endpoint
 }
 
-output "database_port" {
-  description = "Port bazy danych"
-  value       = aws_db_instance.postgres.port
+output "rds_address" {
+  value = aws_db_instance.postgres.address
+}
+
+output "rds_port" {
+  value = aws_db_instance.postgres.port
+}
+
+output "rds_master_username" {
+  value = aws_db_instance.postgres.username
 }
