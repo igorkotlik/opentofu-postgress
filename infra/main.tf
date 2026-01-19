@@ -3,7 +3,7 @@ resource "aws_db_instance" "postgres" {
   allocated_storage = 20
   storage_type      = "gp2"
   engine            = "postgres"
-  engine_version    = "16.3"
+  engine_version    = "16.11"
   instance_class    = var.instance_class
   username          = "postgres"
 
